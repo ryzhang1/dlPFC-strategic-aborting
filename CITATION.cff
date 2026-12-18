@@ -8,6 +8,7 @@ authors:
   - given-names: Xaq
     family-names: Pitkow
 version: 1.0.1
+doi: 10.5281/zenodo.25396537
 license: Apache-2.0
 repository-code: "https://github.com/ryzhang1/dlPFC-strategic-aborting"
 preferred-citation:
