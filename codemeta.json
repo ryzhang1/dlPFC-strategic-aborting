@@ -1,0 +1,46 @@
+{
+  "@context": "https://w3id.org/codemeta/4.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Neural and computational correlates of strategic aborting and long-run policy optimization in the dorsolateral prefrontal cortex",
+  "description": "Computational models, training procedures, and reproducible analysis workflows for investigating how intelligent systems learn to abandon less promising opportunities in favor of better future outcomes.",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Ruiyi",
+      "familyName": "Zhang"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Xaq",
+      "familyName": "Pitkow"
+    }
+  ],
+  "codeRepository": "https://github.com/ryzhang1/dlPFC-strategic-aborting",
+  "softwareVersion": "1.0.1",
+  "license": "https://spdx.org/licenses/Apache-2.0.html",
+  "programmingLanguage": "Python",
+  "applicationCategory": "Computational Neuroscience",
+  "keywords": [
+    "NeuroAI",
+    "computational neuroscience",
+    "reinforcement learning",
+    "strategic trial aborting",
+    "decision-making",
+    "prefrontal cortex",
+    "reproducible research"
+  ],
+  "softwareRequirements": [
+    "Python 3.8.8",
+    "PyTorch 1.10.0",
+    "Jupyter 1.0.0",
+    "scikit-learn 0.24.1",
+    "pandas 1.2.4",
+    "Matplotlib 3.5.3",
+    "SciPy 1.10.1"
+  ],
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "name": "Neural and computational correlates of strategic aborting and long-run policy optimization in the dorsolateral prefrontal cortex",
+    "identifier": "https://doi.org/10.1038/s41467-026-74783-6"
+  }
+}
