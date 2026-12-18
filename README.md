@@ -138,3 +138,4 @@ It is known for PyTorch that
 
 In all code implementations, we consistently set random seeds to ensure reproducibility in the presence of randomness. By testing on two Windows machines, each equipped with a CUDA GPU, we found that using the same random seeds leads to exactly the same outcomes for model evaluation. Therefore, all results in the analysis notebooks that only involve model evaluation can be exactly reproduced. However, the outcomes across different machines differ for model training when requiring model update on GPUs. Therefore, training with the same seeds across machines does not result in the exact learned neural weights (see this [discussion](https://discuss.pytorch.org/t/reproducibility-over-different-machines/63047) and this [discussion](https://github.com/pytorch/pytorch/issues/38219)). Nevertheless, the conclusions of the results still hold statistically when averaging across enough random seeds.
 
+**Software version:** v1.0.1
