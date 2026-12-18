@@ -1,15 +1,27 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it and the associated publication."
-title: "dlPFC-strategic-aborting"
+message: "If you use this software, please cite the software and associated publication."
+title: "Neural and computational correlates of strategic aborting and long-run policy optimization in the dorsolateral prefrontal cortex"
 type: software
 authors:
-  - family-names: "Zhang"
-    given-names: "Ruiyi"
-version: "1.0.1"
+  - given-names: Ruiyi
+    family-names: Zhang
+  - given-names: Xaq
+    family-names: Pitkow
+version: 1.0.1
 license: Apache-2.0
 repository-code: "https://github.com/ryzhang1/dlPFC-strategic-aborting"
-keywords:
-  - NeuroAI
-  - computational neuroscience
-  - neural networks
-  - reproducibility
+preferred-citation:
+  type: article
+  title: "Neural and computational correlates of strategic aborting and long-run policy optimization in the dorsolateral prefrontal cortex"
+  authors:
+    - given-names: Jean-Paul
+      family-names: Noel
+    - given-names: Ruiyi
+      family-names: Zhang
+    - given-names: Xaq
+      family-names: Pitkow
+    - given-names: Dora E.
+      family-names: Angelaki
+  journal: Nature Communications
+  year: 2026
+  doi: 10.1038/s41467-026-74783-6
