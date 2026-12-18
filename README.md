@@ -1,6 +1,23 @@
 # dlPFC in strategic trial aborting
 
-This is a project building models that exhibit trial-aborting beahvior. See [paper](https://doi.org/10.1101/2024.11.28.625897).
+This project investigates how intelligent systems learn when
+to abandon an unpromising opportunity and pursue a better one.
+We develop computational models to understand the neural
+mechanisms underlying this decision-making strategy.
+
+See the [published paper](https://doi.org/10.1038/s41467-026-74783-6)
+
+**Software version:** v1.0.1
+
+**License:** [Apache-2.0](LICENSE)
+
+**Archived software:** [Zenodo](https://doi.org/10.5281/zenodo.25396537)
+
+**Research data:** [Zenodo](https://zenodo.org/records/18500514)
+
+**Metadata and citation:** See [codemeta.json](codemeta.json)
+and [CITATION.cff](CITATION.cff).
+
 
 All the codes have been tested on Windows machines with Anaconda and CUDA-capable GPUs. The following instructions allow users to run codes in this repo based on the Windows+CUDA GPU system that has been used. However, in general, MacOS or Linux machines, with or without GPUs, should also work with slight modifications in the setup.
 
